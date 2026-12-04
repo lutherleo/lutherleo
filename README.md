@@ -252,6 +252,18 @@ All **35 opcodes**, 64×32 XOR sprite rendering, SDL2 graphics and input, delay/
 
 </details>
 
+#### Security tooling
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**huntql**](https://github.com/lutherleo/huntql) | Pipe-based threat-hunting query language for Zeek logs with beaconing, long-tail and first-seen hunts | `Rust` `Zeek` |
+| [**timeliner**](https://github.com/lutherleo/timeliner) | Linux forensic super-timeline: logs, logins, shell history and journal merged into one UTC timeline tagged by YAML rules | `Rust` `DFIR` |
+| [**evidencelocker**](https://github.com/lutherleo/evidencelocker) | Live-response triage collector writing signed, Merkle-verified evidence bundles with a hash-chained custody log | `Go` `Ed25519` |
+| [**gatekeep**](https://github.com/lutherleo/gatekeep) | Identity-aware reverse proxy: OIDC + PKCE, device posture and CEL policy on every request | `Go` `OIDC` `CEL` |
+| [**mcpgate**](https://github.com/lutherleo/mcpgate) | Security gateway for MCP: OAuth 2.1, per-client tool RBAC, rate limits and tool-definition pinning | `Python` `MCP` |
+| [**originbound**](https://github.com/lutherleo/originbound) | Lab that relays the same phishing attack against TOTP and WebAuthn and shows which protocol field stops it | `TypeScript` `WebAuthn` |
+| [**sessionprops**](https://github.com/lutherleo/sessionprops) | Session-security invariants checked against generated operation sequences, mapped to OWASP ASVS | `TypeScript` |
+
 ---
 
 ### &nbsp;❯&nbsp; Impact at a glance
